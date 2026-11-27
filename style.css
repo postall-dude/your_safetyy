@@ -1,0 +1,269 @@
+
+/* Общие настройки страницы */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080808;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+
+/* Шапка сайта */
+
+.header {
+    width: 100%;
+    padding: 20px 8%;
+    background-color: #111111;
+    border-bottom: 1px solid #292929;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navigation {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    color: #cccccc;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.navigation a:hover {
+    color: #ffffff;
+}
+
+
+/* Общие настройки разделов */
+
+.section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 90px 30px;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+
+/* Главная страница */
+
+.home {
+    text-align: center;
+    padding-top: 110px;
+}
+
+.home h1 {
+    font-size: 46px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #999999;
+    font-size: 18px;
+    margin-bottom: 70px;
+}
+
+.definition {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.definition h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.definition p {
+    color: #cccccc;
+    font-size: 17px;
+}
+
+.line {
+    width: 100%;
+    height: 1px;
+    background-color: #444444;
+    margin: 40px auto;
+}
+
+.note {
+    max-width: 750px;
+    margin: 55px auto 0;
+    color: #888888;
+    font-size: 14px;
+}
+
+
+/* Карточки примеров */
+
+.example {
+    background-color: #111111;
+    border: 1px solid #292929;
+    border-radius: 8px;
+    padding: 30px;
+    margin-bottom: 22px;
+}
+
+.example h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.example p {
+    color: #cccccc;
+    margin-top: 12px;
+}
+
+.category {
+    color: #888888;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* Нижняя часть сайта */
+
+.footer {
+    background-color: #111111;
+    border-top: 1px solid #292929;
+    text-align: center;
+    padding: 30px;
+}
+
+.footer p {
+    color: #888888;
+    font-size: 14px;
+}
+
+
+/* Отображение на телефонах */
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 20px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navigation {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .section {
+        padding: 60px 20px;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+        margin-bottom: 50px;
+    }
+
+    .definition h2 {
+        font-size: 22px;
+    }
+
+    .definition p {
+        font-size: 15px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .example {
+        padding: 22px;
+    }
+}
+/* Колонки с примерами приложений */
+
+.applications {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+}
+
+.application-column {
+    padding: 25px 30px;
+}
+
+.application-column:not(:last-child) {
+    border-right: 1px solid #444444;
+}
+
+.application-column h3 {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.application-column p {
+    color: #cccccc;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* Отображение на телефонах */
+
+@media (max-width: 700px) {
+    .applications {
+        grid-template-columns: 1fr;
+    }
+
+    .application-column:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid #444444;
+    }
+}
+/* Выравнивание разделительных линий */
+
+.application-column h3 {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.application-column p:first-of-type {
+    min-height: 190px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.application-column .line {
+    margin: 25px auto;
+}
+.navigation a.active {
+    color: #ffffff;
+    font-weight: bold;
+}
